@@ -3,12 +3,12 @@ import { Box, Flex, Grid, Heading, Link, Text } from '@chakra-ui/react'
 const games = [
   {
     name: 'Ninefold',
-    description: 'A strategic puzzle challenge built around layered spatial logic.',
+    description: 'A strategic puzzle built around layered spatial logic and satisfying solves.',
     href: 'https://ninefold.epicbadtiming.com',
   },
   {
     name: 'Wordtrace',
-    description: 'A fast word-hunting game where pattern recognition wins rounds.',
+    description: 'A fast word-hunting challenge where pattern recognition wins rounds.',
     href: 'https://wordtrace.epicbadtiming.com',
   },
 ]
@@ -31,10 +31,10 @@ export function HomePage() {
             EBT Games
           </Text>
           <Heading size={{ base: '3xl', md: '4xl' }}>
-            Focused browser games with clean mechanics and quick replay loops.
+            Small games. Sharp loops. Built to replay.
           </Heading>
           <Text textStyle="lg" color="text.muted">
-            Pick a game below and launch it instantly.
+            Choose a title and jump in instantly.
           </Text>
         </Flex>
 
